@@ -1,0 +1,7 @@
+openai
+streamlit
+pyttsx3
+speechrecognition
+pyaudio
+langchain
+faiss-cpupdfminer.six
