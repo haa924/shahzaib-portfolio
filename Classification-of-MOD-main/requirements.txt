@@ -1,0 +1,11 @@
+gradio
+torch
+torchvision
+timm
+numpy
+faiss-cpu
+matplotlib
+sentence-transformers
+pillow
+opencv-python
+google-generativeai
