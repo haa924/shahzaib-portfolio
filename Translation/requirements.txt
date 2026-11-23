@@ -1,3 +1,0 @@
-gradio
-deep-translator
-spaces
