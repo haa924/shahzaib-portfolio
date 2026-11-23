@@ -1,0 +1,75 @@
+1. Academic Policies
+✅ "What is the attendance policy?"
+✅ "Attendance requirement kya hai?"
+✅ "How many absences are allowed?"
+✅ "Late submission ki policy kya hai?"
+✅ "Grade calculation kaise hoti hai?"
+✅ "Exam policy kya hai?"
+
+
+2. Administrative Procedures
+✅ "How do I register for courses?"
+✅ "Course registration kaise kare?"
+✅ "What are the admission requirements?"
+✅ "Admission process kya hai?"
+✅ "How to apply for transcripts?"
+✅ "ID card kaise milega?"
+
+
+3. Student Services
+✅ "What facilities are available?"
+✅ "Library mein kya services hain?"
+✅ "Computer lab access kaise mile?"
+✅ "Counseling services available hain?"
+✅ "Health services kahan hain?"
+✅ "Hostel facility hai kya?"
+
+
+4. Program Information
+✅ "What is the vision of the Informatics program?"
+✅ "Curriculum structure kya hai?"
+✅ "What subjects are taught?"
+✅ "How many semesters are there?"
+✅ "Final year project mandatory hai?"
+
+5. Academic Support
+✅ "How to get academic advising?"
+✅ "Tutoring services available hain?"
+✅ "Library hours kya hain?"
+✅ "Online resources kahan milenge?"
+✅ "Study groups kaise join karein?"
+
+
+
+
+
+
+🚀 Final Year Project (FYP-1) Completed | QUEST University | BS Data Science (22 Batch)
+
+I’m pleased to share that we have successfully presented our Final Year Project (FYP-1) titled:
+
+🔹 AI-Based Data Preprocessing and Analytics System
+
+This project focuses on the design and development of an intelligent, automated system that:
+
+Handles missing values, duplicate records, and outliers
+
+Performs automated data preprocessing
+Generates analytical insights and visualizations
+
+Simplifies data analysis for non-technical users
+
+Through this project, we strengthened our understanding of: 📊 Data Preprocessing Techniques
+
+🤖 Intelligent and Automated Systems
+📈 Data Analysis & Visualization
+🧠 Real-World Problem Solving
+
+I would like to express my sincere gratitude to our respected Dr. Mehwish Leghari for her continuous guidance and support throughout this phase.
+
+This project was completed collaboratively with my team members Fakhir Khan, Faraz Ahmed, Talha Ahmed, and Ali Hyder Khan.
+
+Quaid-e-Awam University of Engineering, Sciences and Technology Nawabshah 
+
+hashtag#FYP hashtag#DataScience hashtag#finalyearproject hashtag#FYP1 hashtag#ArtificialIntelligence hashtag#MachineLearning hashtag#DataAnalytics hashtag#FinalYearProject hashtag#QUEST hashtag#LearningJourney hashtag#DataAnalyst
+

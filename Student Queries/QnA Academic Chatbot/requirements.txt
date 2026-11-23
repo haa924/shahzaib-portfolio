@@ -1,0 +1,7 @@
+pandas
+gradio
+langchain-core
+langchain-community
+langchain-openai
+sentence-transformers
+faiss-cpu

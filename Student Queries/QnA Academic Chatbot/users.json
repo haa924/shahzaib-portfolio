@@ -1,0 +1,38 @@
+{
+  "S001": "pass123",
+  "S002": "pass456",
+  "S003": "pass789",
+  "admin": "admin123",
+  "s001": {
+    "name": "shahzaib",
+    "email": "arainshahzaib396@gmail.com",
+    "password": "654321",
+    "created_at": "2026-02-01 04:58:06"
+  },
+  "01": {
+    "name": "shahzaib",
+    "email": "arainshahzaib396@gmail.com",
+    "password": "654321",
+    "created_at": "2026-02-02 04:18:20"
+  },
+  "02": {
+    "name": "Hadi",
+    "email": "hadi877@gmail.com",
+    "password": "789456"
+  },
+  "005": {
+    "name": "Hammad",
+    "email": "hammad344@gmail.com",
+    "password": "456987"
+  },
+  "001": {
+    "name": "dyan",
+    "email": "dyanarain345@gmail.com",
+    "password": "789456"
+  },
+  "004": {
+    "name": "arain",
+    "email": "shahazaib.322@gmail.com",
+    "password": "258963"
+  }
+}
