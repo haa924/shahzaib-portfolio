@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-dotenv
+transformers
+torch
+gtts
+pydantic
+requests
+pyTelegramBotAPI
+sqlite-utils
+sentence-transformers
+streamlit
+SpeechRecognition
