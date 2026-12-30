@@ -1156,6 +1156,10 @@
       projects = data.projects || [];
       updateGithubBanner(data.github);
       renderProjects();
+      if (!projects.length && data.github && data.github.syncing) {
+        $("githubStatusText").textContent = "Syncing 10 GitHub projects in background...";
+        setTimeout(fetchProjectsFromBackend, 3000);
+      }
     }
 
     async function syncGithubNow() {

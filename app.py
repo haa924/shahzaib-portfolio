@@ -690,6 +690,7 @@ def sync_github_repository(force: bool = True) -> dict[str, Any]:
                     projects.append(rec)
 
     status["project_count"] = len(projects)
+    status["syncing"] = False
     STATE["github_status"] = status
     STATE["projects"] = projects
     return status
@@ -929,10 +930,40 @@ APP_MANAGER = AppProcessManager()
 async def lifespan(_app: FastAPI):
     REPO_CACHE_DIR.mkdir(parents=True, exist_ok=True)
     DATA_DIR.mkdir(parents=True, exist_ok=True)
-    sync_github_repository(force=False)
+    # Discover local/cached projects immediately without blocking port binding; refresh in background if needed
+    local_found = _discover_projects_in_repo(BASE_DIR, GITHUB_REPO, GITHUB_BRANCH or "main", "local-repo")
+    target_dir = REPO_CACHE_DIR / _slugify(GITHUB_REPO)
+    if local_found:
+        STATE["projects"] = local_found
+        STATE["github_status"].update({
+            "connected": True,
+            "http_status": 200,
+            "branch": GITHUB_BRANCH or "main",
+            "project_count": len(local_found),
+            "syncing": False,
+        })
+    elif target_dir.exists():
+        cached = _discover_projects_in_repo(target_dir, GITHUB_REPO, GITHUB_BRANCH or "main", "github-cache")
+        if cached:
+            STATE["projects"] = cached
+            STATE["github_status"].update({
+                "connected": True,
+                "http_status": 200,
+                "branch": GITHUB_BRANCH or "main",
+                "project_count": len(cached),
+                "syncing": False,
+            })
+
+    sync_task = None
+    if not STATE["projects"]:
+        STATE["github_status"]["syncing"] = True
+        sync_task = asyncio.create_task(asyncio.to_thread(sync_github_repository, False))
+
     try:
         yield
     finally:
+        if sync_task and not sync_task.done():
+            sync_task.cancel()
         APP_MANAGER.stop_all()
 
 

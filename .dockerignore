@@ -1,0 +1,15 @@
+.git/
+.github/
+repo_cache/
+data/
+__pycache__/
+**/__pycache__/
+**/venv/
+**/.venv/
+**/node_modules/
+PlantVilage/PlantVillageData/
+skin/files/
+**/*.msi
+**/*.exe
+**/*.zip
+*.log
