@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: shahzaib-ai-portfolio
+    runtime: docker
+    dockerfilePath: ./Dockerfile.render
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: GITHUB_REPO
+        value: haa924/shahzaib-portfolio
+      - key: MAX_RUNNING_APPS
+        value: "1"

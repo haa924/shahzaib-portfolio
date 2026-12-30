@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shahzaib Arain — Data Science, AI, Machine Learning and Data Analytics portfolio." />
+  <title>Shahzaib Arain | Data Science & AI Portfolio</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#06111f",
+            panel: "#091a2d",
+            line: "#17365b",
+            cyanx: "#22d3ee",
+            purplex: "#7c3aed"
+          },
+          boxShadow: {
+            glow: "0 0 35px rgba(34,211,238,.10)"
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      background:
+        radial-gradient(circle at 15% 10%, rgba(37,99,235,.12), transparent 30%),
+        radial-gradient(circle at 85% 15%, rgba(124,58,237,.12), transparent 28%),
+        #030b15;
+      color: #e5eef9;
+    }
+    .glass {
+      background: rgba(7, 23, 40, .76);
+      border: 1px solid rgba(45, 95, 145, .55);
+      box-shadow: 0 0 35px rgba(0,0,0,.20);
+      backdrop-filter: blur(12px);
+    }
+    .card {
+      background: linear-gradient(145deg, rgba(10,31,52,.94), rgba(4,17,30,.94));
+      border: 1px solid rgba(40,92,140,.55);
+    }
+    .gradient-text {
+      background: linear-gradient(90deg, #22d3ee, #6366f1, #a855f7);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .btn { transition: .2s ease; }
+    .btn:hover { transform: translateY(-1px); }
+    .grid-bg {
+      background-image:
+        linear-gradient(rgba(45,95,145,.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(45,95,145,.08) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .drop-active { border-color: #22d3ee !important; background: rgba(34,211,238,.06); }
+    .status-dot { width: 8px; height: 8px; border-radius: 999px; display: inline-block; }
+    .scrollbar::-webkit-scrollbar { width: 7px; }
+    .scrollbar::-webkit-scrollbar-thumb { background: #24496d; border-radius: 99px; }
+  </style>
+</head>
+
+<body class="min-h-screen font-sans">
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-[#030b15]/90 backdrop-blur-xl">
+    <div class="max-w-[1500px] mx-auto px-4 lg:px-6 h-16 flex items-center justify-between">
+      <a href="#home" class="font-bold tracking-tight text-lg">
+        <span class="text-cyan-300">&lt;/&gt;</span> Shahzaib Arain
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-sm text-slate-300">
+        <a href="#home" class="hover:text-cyan-300">Home</a>
+        <a href="#about" class="hover:text-cyan-300">About</a>
+        <a href="#skills" class="hover:text-cyan-300">Skills</a>
+        <a href="#projects" class="hover:text-cyan-300">Projects</a>
+        <a href="#lab" class="hover:text-cyan-300">AI Lab</a>
+        <a href="#certifications" class="hover:text-cyan-300">Certifications</a>
+        <a href="#contact" class="hover:text-cyan-300">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a class="hidden sm:inline-flex btn px-4 py-2 rounded-lg border border-cyan-500/40 text-cyan-200 hover:bg-cyan-500/10 text-sm font-semibold"
+           href="/assets/Shahzaib-Arain-Cover-Letter.pdf" target="_blank" id="coverLetterBtnTop">Cover Letter</a>
+        <a class="hidden sm:inline-flex btn px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold"
+           href="/assets/Shahzaib-Arain-CV.pdf" target="_blank" id="cvBtnTop">Download CV</a>
+        <button id="mobileMenuBtn" class="lg:hidden px-3 py-2 rounded-lg border border-slate-700">☰</button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-800 px-5 py-4">
+      <div class="grid gap-3 text-sm">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#lab">AI Lab</a><a href="#research">Research</a>
+        <a href="#powerbi">Power BI</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-[1500px] mx-auto">
+    <!-- HERO -->
+    <section id="home" class="grid lg:grid-cols-2 gap-6 p-4 lg:p-6 min-h-[620px] items-center grid-bg">
+      <div class="px-2 lg:px-6">
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-cyan-500/40 bg-cyan-500/5 text-cyan-300 text-xs font-semibold">
+          ✦ Welcome to my portfolio
+        </span>
+        <p class="mt-6 text-3xl md:text-5xl font-bold">Hi, I’m</p>
+        <h1 class="text-5xl md:text-7xl font-black mt-1 gradient-text">Shahzaib Arain</h1>
+        <p class="mt-4 text-lg md:text-xl text-slate-200">Data Science | Machine Learning | Artificial Intelligence</p>
+        <p class="mt-5 max-w-2xl text-slate-400 leading-7">
+          I build intelligent solutions using Machine Learning, Deep Learning,
+          Computer Vision, Generative AI and Data Analytics to solve real-world problems.
+        </p>
+        <div class="flex flex-wrap gap-3 mt-7">
+          <a href="#projects" class="btn px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 font-semibold">View Projects →</a>
+          <a href="#lab" class="btn px-5 py-3 rounded-xl border border-cyan-500/50 text-cyan-200 hover:bg-cyan-500/10 font-semibold">Live AI Lab</a>
+        </div>
+        <div class="flex flex-wrap gap-6 mt-8 text-sm text-slate-300">
+          <a id="heroGithubLink" href="https://github.com/haa924/shahzaib-portfolio" target="_blank" class="hover:text-cyan-300">◉ GitHub</a>
+          <a href="https://www.linkedin.com/in/shahzaib-arain-ba9448323/" target="_blank" class="hover:text-cyan-300">in LinkedIn</a>
+          <a href="https://www.kaggle.com/shahzaib0806" target="_blank" class="hover:text-cyan-300">✦ Kaggle</a>
+          <a href="https://huggingface.co/ShahzaibArain" target="_blank" class="hover:text-cyan-300">🤗 Hugging Face</a>
+        </div>
+      </div>
+
+      <!-- PERMANENT PROFILE IMAGE -->
+      <div class="relative min-h-[470px] flex items-center justify-center">
+        <div class="absolute w-[360px] h-[360px] rounded-full bg-indigo-600/20 blur-3xl"></div>
+        <div class="relative w-full max-w-[440px]">
+          <div class="card rounded-3xl p-4 shadow-glow border border-cyan-500/30 overflow-hidden">
+            <img id="profileImage"
+                 src="/assets/profile.jpg"
+                 alt="Shahzaib Arain"
+                 class="w-full h-[430px] object-cover object-top rounded-2xl" />
+            <div class="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
+              <span class="font-semibold text-cyan-300">Shahzaib Arain</span>
+              <span class="inline-flex items-center gap-1.5 text-emerald-300">
+                <span class="status-dot bg-emerald-400"></span> AI &amp; Data Science
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT + SKILLS -->
+    <section class="grid lg:grid-cols-2 gap-4 p-4 lg:px-6">
+      <article id="about" class="glass rounded-2xl p-6">
+        <h2 class="text-2xl font-bold mb-5">👤 About Me</h2>
+        <p class="text-slate-400 leading-7">
+          I’m a Data Science &amp; AI enthusiast focused on building practical intelligent systems.
+          My interests include Machine Learning, Deep Learning, Computer Vision, NLP,
+          Generative AI and Data Analytics.
+        </p>
+        <div class="grid sm:grid-cols-2 gap-4 mt-6 text-sm">
+          <div><span class="text-slate-500">📍 Location</span><br><b>Hyderabad, Sindh, Pakistan</b></div>
+          <div><span class="text-slate-500">🎓 Education</span><br><b>BS Data Science (QUEST, Graduated Nov 2026)</b></div>
+          <div><span class="text-slate-500">💼 Focus</span><br><b>Data / AI / ML / BI</b></div>
+          <div><span class="text-slate-500">✉ Email</span><br><a id="emailText" href="mailto:arainshahzaib396@gmail.com" class="font-bold hover:text-cyan-300">arainshahzaib396@gmail.com</a></div>
+        </div>
+        <div class="flex flex-wrap gap-3 mt-7">
+          <a href="/assets/Shahzaib-Arain-CV.pdf" target="_blank" id="cvBtnAbout" class="inline-flex px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 font-semibold">Download CV</a>
+          <a href="/assets/Shahzaib-Arain-Cover-Letter.pdf" target="_blank" id="coverLetterBtnAbout" class="inline-flex px-5 py-3 rounded-xl border border-cyan-500/40 text-cyan-200 hover:bg-cyan-500/10 font-semibold">Download Cover Letter</a>
+        </div>
+      </article>
+
+      <article id="skills" class="glass rounded-2xl p-6">
+        <h2 class="text-2xl font-bold mb-5">⚙ Skills</h2>
+        <div id="skillsGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-3"></div>
+      </article>
+    </section>
+
+    <!-- PROJECTS (CONNECTED TO GITHUB REPOSITORY) -->
+    <section id="projects" class="p-4 lg:px-6 mt-2">
+      <div class="glass rounded-2xl p-6">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div>
+            <h2 class="text-2xl font-bold">📁 GitHub Live Projects</h2>
+            <p class="text-slate-400 text-sm mt-1">
+              Automatically synced from
+              <a id="repoHeaderLink" href="https://github.com/haa924/shahzaib-portfolio" target="_blank" class="text-cyan-300 hover:underline">
+                github.com/haa924/shahzaib-portfolio
+              </a>
+              and powered by the Python FastAPI backend.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <span id="githubBadge" class="inline-flex items-center gap-2 text-xs px-3 py-2 rounded-full border border-slate-700 bg-slate-900/70 text-slate-300">
+              <span id="githubDot" class="status-dot bg-amber-400"></span>
+              <span id="githubStatusText">Connecting to GitHub...</span>
+            </span>
+            <button id="syncGithubBtn" class="btn px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-semibold">
+              ↻ Sync GitHub
+            </button>
+          </div>
+        </div>
+
+        <div id="githubNotice" class="hidden mt-4 p-4 rounded-xl border border-amber-500/30 bg-amber-500/5 text-sm text-amber-200"></div>
+        <div id="projectGrid" class="grid md:grid-cols-2 xl:grid-cols-3 gap-4 mt-6"></div>
+      </div>
+    </section>
+
+    <!-- AI LAB (PYTHON BACKEND RUNNER) -->
+    <section id="lab" class="p-4 lg:px-6 mt-2">
+      <div class="glass rounded-2xl p-6">
+        <div class="mb-5">
+          <h2 class="text-2xl font-bold">🧪 Live AI Lab (Python Backend)</h2>
+          <p class="text-slate-400 text-sm mt-1">
+            Select any synced GitHub project below to run live inference on the Python backend or inspect its notebook &amp; code.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-[280px_1fr] gap-5">
+          <aside class="card rounded-2xl p-4">
+            <label class="text-xs text-slate-400">Select a GitHub Project</label>
+            <select id="labProjectSelect" class="w-full mt-2 bg-[#061423] border border-slate-700 rounded-xl px-3 py-3 outline-none"></select>
+
+            <div class="mt-5 space-y-4 text-sm">
+              <div><span class="status-dot bg-emerald-400 mr-2"></span><b>Status</b><div id="modelStatus" class="text-slate-400 ml-5">Waiting for sync</div></div>
+              <div>◉ <b>Runtime</b><div id="runtimeLabel" class="text-slate-400 ml-5">Python FastAPI</div></div>
+              <div>◉ <b>Source</b><div id="sourceLabel" class="text-slate-400 ml-5">haa924/shahzaib-portfolio</div></div>
+            </div>
+
+            <div class="mt-6 p-4 rounded-xl bg-indigo-500/10 border border-indigo-500/30 text-xs text-slate-300">
+              <b class="text-indigo-300">⚡ Python Backend Engine</b>
+              <p class="mt-2">Projects from your GitHub repository execute on FastAPI (ONNX Runtime, Scikit-Learn, or custom Python <code>predict.py</code> runners).</p>
+            </div>
+          </aside>
+
+          <div class="card rounded-2xl p-5">
+            <!-- MODE TABS: REAL APP UI vs QUICK API -->
+            <div id="labModeBar" class="hidden flex flex-wrap items-center justify-between gap-3 pb-4 mb-4 border-b border-slate-800">
+              <div class="flex gap-2">
+                <button id="tabRealUiBtn" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold">
+                  🖥️ Real Project UI
+                </button>
+                <button id="tabQuickApiBtn" class="px-4 py-2 rounded-xl border border-slate-700 text-slate-300 hover:border-cyan-400/50 text-xs font-semibold">
+                  ⚡ Quick API Mode
+                </button>
+              </div>
+              <div id="realUiControls" class="hidden flex items-center gap-2">
+                <a id="openNewTabBtn" href="#" target="_blank" class="px-3 py-1.5 rounded-lg border border-cyan-500/40 text-cyan-300 text-xs hover:bg-cyan-500/10">
+                  Open Fullscreen ↗
+                </a>
+                <button id="stopRealUiBtn" class="px-3 py-1.5 rounded-lg border border-red-500/40 text-red-300 text-xs hover:bg-red-500/10">
+                  Stop App
+                </button>
+              </div>
+            </div>
+
+            <!-- REAL STREAMLIT / GRADIO / REACT UI VIEWPORT -->
+            <div id="realUiArea" class="hidden">
+              <div id="realUiLoading" class="hidden py-16 text-center text-slate-300">
+                <div class="text-4xl mb-3 animate-pulse">🚀</div>
+                <p id="realUiLoadingText" class="font-semibold">Starting real project UI...</p>
+                <p class="text-xs text-slate-500 mt-1">First startup can take 5–20 seconds while Python loads the app.</p>
+              </div>
+              <div id="realUiError" class="hidden p-4 rounded-xl border border-red-500/30 bg-red-500/5 text-red-200 text-sm"></div>
+              <iframe id="realUiFrame" class="hidden w-full h-[760px] rounded-2xl border border-slate-800 bg-white"></iframe>
+            </div>
+
+            <!-- IMAGE INPUT AREA -->
+            <div id="imageDemoArea" class="hidden">
+              <div id="imageDrop"
+                   class="border-2 border-dashed border-indigo-500/50 rounded-2xl min-h-[210px] flex items-center justify-center text-center cursor-pointer transition">
+                <div>
+                  <div class="text-5xl">🖼️</div>
+                  <h3 class="font-bold mt-3">Choose a sample image to test the model</h3>
+                  <p class="text-sm text-slate-500 mt-1">JPG / PNG / WEBP</p>
+                </div>
+              </div>
+              <input id="imageInput" type="file" accept="image/png,image/jpeg,image/webp" class="hidden" />
+              <img id="imagePreview" class="hidden max-h-72 mx-auto rounded-xl mt-4 object-contain" alt="Test input" />
+              <div id="imageExtraFields" class="grid sm:grid-cols-2 gap-3 mt-4"></div>
+              <button id="analyzeBtn" class="w-full mt-4 px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 font-semibold disabled:opacity-40" disabled>
+                Run Live Prediction
+              </button>
+            </div>
+
+            <!-- TABULAR / JSON / TEXT INPUT AREA -->
+            <div id="jsonDemoArea" class="hidden space-y-4">
+              <div id="dynamicFields" class="grid sm:grid-cols-2 gap-3"></div>
+              <div id="rawJsonWrap">
+                <label class="text-xs text-slate-400">Input Payload (JSON)</label>
+                <textarea id="jsonInput" rows="5" class="w-full mt-1 bg-[#061423] border border-slate-700 rounded-xl p-3 font-mono text-xs outline-none" placeholder='{"features": [1.0, 2.0, 3.0]}'></textarea>
+              </div>
+              <button id="runJsonBtn" class="w-full px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 font-semibold">
+                Run Live Python Inference
+              </button>
+            </div>
+
+            <!-- INSPECT / NOTEBOOK / README AREA -->
+            <div id="inspectDemoArea" class="hidden space-y-4">
+              <div id="inspectContent" class="space-y-4 text-sm text-slate-300"></div>
+            </div>
+
+            <!-- EMPTY STATE -->
+            <div id="emptyLabArea" class="text-center py-12 text-slate-400">
+              <div class="text-5xl mb-3">🔗</div>
+              <p class="font-semibold text-slate-200">No runnable GitHub projects loaded yet</p>
+              <p class="text-sm mt-1">Connect your GitHub repository and click <b>Sync GitHub</b> to load your live projects.</p>
+            </div>
+
+            <div class="mt-5">
+              <div class="flex justify-between text-xs text-slate-400">
+                <span id="progressLabel">Ready</span><span id="progressValue">0%</span>
+              </div>
+              <div class="h-2 rounded-full bg-slate-800 mt-2 overflow-hidden">
+                <div id="progressBar" class="h-full w-0 bg-gradient-to-r from-cyan-400 to-indigo-500 transition-all"></div>
+              </div>
+            </div>
+
+            <div id="resultPanel" class="hidden mt-6"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH PAPERS -->
+    <section id="research" class="p-4 lg:px-6 mt-2">
+      <div class="glass rounded-2xl p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div>
+            <h2 class="text-2xl font-bold">📄 Research Papers</h2>
+            <p class="text-slate-400 text-sm mt-1">Research work, publications and academic papers.</p>
+          </div>
+          <span class="text-xs px-3 py-2 rounded-full border border-cyan-500/30 text-cyan-300 bg-cyan-500/5">Research &amp; Publications</span>
+        </div>
+        <div id="researchGrid" class="grid md:grid-cols-2 xl:grid-cols-3 gap-4 mt-6"></div>
+      </div>
+    </section>
+
+    <!-- POWER BI PROJECTS -->
+    <section id="powerbi" class="p-4 lg:px-6 mt-2">
+      <div class="glass rounded-2xl p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div>
+            <h2 class="text-2xl font-bold">📊 Power BI Projects</h2>
+            <p class="text-slate-400 text-sm mt-1">Interactive dashboards, data visualization and business intelligence projects.</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="text-xs px-3 py-2 rounded-full border border-amber-500/30 text-amber-300 bg-amber-500/5">Data Analytics</span>
+            <button id="openPowerBiModalBtn" class="btn px-4 py-2 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/40 text-amber-200 text-xs font-semibold">
+              ＋ Add Power BI Project
+            </button>
+          </div>
+        </div>
+        <div id="powerBiGrid" class="grid md:grid-cols-2 xl:grid-cols-3 gap-4 mt-6"></div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="p-4 lg:px-6 mt-2">
+      <div class="glass rounded-2xl p-6">
+        <h2 class="text-2xl font-bold">🏆 Certifications &amp; Learning</h2>
+        <p class="text-slate-400 text-sm mt-1">Verified credentials and completion badges from Google Cloud.</p>
+        <div id="certGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4 mt-6"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="grid lg:grid-cols-2 gap-4 p-4 lg:px-6 mt-2 mb-10">
+      <div class="glass rounded-2xl p-6">
+        <h2 class="text-2xl font-bold">✉ Contact</h2>
+        <p class="text-slate-400 mt-1">Let’s work together!</p>
+        <div class="mt-6 space-y-4 text-slate-300">
+          <p>✉ <a id="contactEmail" href="mailto:arainshahzaib396@gmail.com" class="hover:text-cyan-300">arainshahzaib396@gmail.com</a></p>
+          <p>in <a href="https://www.linkedin.com/in/shahzaib-arain-ba9448323/" target="_blank" class="hover:text-cyan-300">linkedin.com/in/shahzaib-arain-ba9448323</a></p>
+          <p>◉ <a href="https://github.com/haa924/shahzaib-portfolio" target="_blank" class="hover:text-cyan-300">github.com/haa924/shahzaib-portfolio</a></p>
+          <p>✦ <a href="https://www.kaggle.com/shahzaib0806" target="_blank" class="hover:text-cyan-300">kaggle.com/shahzaib0806</a></p>
+          <p>🤗 <a href="https://huggingface.co/ShahzaibArain" target="_blank" class="hover:text-cyan-300">huggingface.co/ShahzaibArain</a></p>
+          <p>📞 <span>03131379554</span></p>
+        </div>
+      </div>
+
+      <form id="contactForm" class="glass rounded-2xl p-6">
+        <h2 class="text-xl font-bold mb-4">Send Message</h2>
+        <input id="contactName" required class="w-full mb-3 bg-[#061423] border border-slate-700 rounded-xl px-4 py-3 outline-none" placeholder="Your name" />
+        <input id="contactSenderEmail" required type="email" class="w-full mb-3 bg-[#061423] border border-slate-700 rounded-xl px-4 py-3 outline-none" placeholder="Your email" />
+        <textarea id="contactMessage" required rows="5" class="w-full mb-3 bg-[#061423] border border-slate-700 rounded-xl px-4 py-3 outline-none" placeholder="Your message"></textarea>
+        <button class="w-full px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 font-semibold">Send Message</button>
+        <p id="contactNotice" class="text-xs text-slate-400 mt-3"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800 py-10">
+    <div class="max-w-[1500px] mx-auto px-6 grid md:grid-cols-4 gap-8">
+      <div class="md:col-span-2">
+        <h3 class="text-xl font-bold gradient-text">Turning Data into Intelligent Solutions</h3>
+        <p class="text-slate-400 mt-2">AI • ML • Deep Learning • Computer Vision • Data Analytics</p>
+      </div>
+      <div class="text-sm text-slate-400">
+        <b class="text-slate-200">Python FastAPI Backend</b>
+        <p class="mt-1">Live AI inference &amp; project execution.</p>
+      </div>
+      <div class="text-sm text-slate-400">
+        <b class="text-slate-200">GitHub Connected</b>
+        <p class="mt-1">Synced directly with <code>haa924/shahzaib-portfolio</code>.</p>
+      </div>
+    </div>
+    <div class="max-w-[1500px] mx-auto px-6 mt-8 pt-6 border-t border-slate-800 text-xs text-slate-500">
+      © <span id="year"></span> Shahzaib Arain. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- ADD POWER BI PROJECT MODAL -->
+  <div id="powerBiModal" class="hidden fixed inset-0 z-[100] bg-black/75 backdrop-blur-sm p-4 overflow-y-auto">
+    <div class="max-w-xl mx-auto mt-10 glass rounded-2xl p-6">
+      <div class="flex items-center justify-between mb-4">
+        <div>
+          <h2 class="text-xl font-bold">📊 Add Power BI Project</h2>
+          <p class="text-xs text-slate-400 mt-1">Saves dashboard image &amp; details directly to your backend repository.</p>
+        </div>
+        <button id="closePowerBiModalBtn" class="text-slate-400 hover:text-white text-2xl">×</button>
+      </div>
+      <form id="powerBiForm" class="space-y-4">
+        <div>
+          <label class="text-xs text-slate-400">Dashboard Title</label>
+          <input id="pbiTitle" required class="w-full mt-1 bg-[#061423] border border-slate-700 rounded-xl px-4 py-2.5 text-sm outline-none" placeholder="e.g. Sales Performance Dashboard" />
+        </div>
+        <div>
+          <label class="text-xs text-slate-400">Category</label>
+          <input id="pbiCategory" class="w-full mt-1 bg-[#061423] border border-slate-700 rounded-xl px-4 py-2.5 text-sm outline-none" value="Power BI / Data Analytics" />
+        </div>
+        <div>
+          <label class="text-xs text-slate-400">Short Description</label>
+          <textarea id="pbiDesc" rows="3" class="w-full mt-1 bg-[#061423] border border-slate-700 rounded-xl px-4 py-2.5 text-sm outline-none" placeholder="Key KPIs, insights, and visuals..."></textarea>
+        </div>
+        <div>
+          <label class="text-xs text-slate-400">Dashboard Screenshot (PNG / JPG / WEBP)</label>
+          <input id="pbiImage" type="file" accept="image/png,image/jpeg,image/webp" required class="w-full mt-1 bg-[#061423] border border-slate-700 rounded-xl px-3 py-2.5 text-sm" />
+        </div>
+        <div>
+          <label class="text-xs text-slate-400">Public Power BI Link (optional)</label>
+          <input id="pbiLink" type="url" class="w-full mt-1 bg-[#061423] border border-slate-700 rounded-xl px-4 py-2.5 text-sm outline-none" placeholder="https://app.powerbi.com/view?..." />
+        </div>
+        <div class="flex justify-end gap-3 pt-2">
+          <button type="button" id="cancelPowerBiModalBtn" class="px-4 py-2.5 rounded-xl border border-slate-700 text-sm">Cancel</button>
+          <button type="submit" id="savePowerBiBtn" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-semibold">Save Power BI Project</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- IMAGE LIGHTBOX MODAL -->
+  <div id="lightboxModal" class="hidden fixed inset-0 z-[110] bg-black/85 backdrop-blur-sm p-4 flex items-center justify-center">
+    <div class="max-w-5xl w-full glass rounded-2xl p-4 relative">
+      <div class="flex items-center justify-between mb-3">
+        <b id="lightboxTitle" class="text-sm text-cyan-300"></b>
+        <button id="closeLightboxBtn" class="text-slate-300 hover:text-white text-2xl leading-none">×</button>
+      </div>
+      <img id="lightboxImg" src="" alt="Preview" class="max-h-[80vh] mx-auto rounded-xl object-contain" />
+    </div>
+  </div>
+
+  <script>
+    const API_BASE = (() => {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const q = params.get("backend");
+        if (q) {
+          const clean = q.replace(/\/+$/, "");
+          localStorage.setItem("portfolio_backend_url", clean);
+          return clean;
+        }
+        if (window.PORTFOLIO_BACKEND_URL) return String(window.PORTFOLIO_BACKEND_URL).replace(/\/+$/, "");
+        return (localStorage.getItem("portfolio_backend_url") || "").replace(/\/+$/, "");
+      } catch {
+        return "";
+      }
+    })();
+
+    const apiUrl = (path) => `${API_BASE}${path}`;
+
+    const STATIC_PROJECTS_FALLBACK = [
+      { id: "ai-doctor", name: "Al-Shifa AI Smart Hospital", description: "Smart OPD symptom triage & specialist doctor consultation engine in Roman Urdu with prescription guidance.", runner_type: "streamlit", input_mode: "form", runnable: false, has_real_ui: false, repo: "haa924/shahzaib-portfolio", github_url: "https://github.com/haa924/shahzaib-portfolio/tree/main/ai%20doctor", files: ["app.py", "hospital_backend.py", "agents.py"] },
+      { id: "skin", name: "DermaMatch AI (Skin & Cosmetic Analyzer)", description: "Computer-vision facial skin analysis + cosmetic ingredient biocompatibility verdict ('Kiya Waja Hai').", runner_type: "streamlit", input_mode: "image+form", runnable: false, has_real_ui: false, repo: "haa924/shahzaib-portfolio", github_url: "https://github.com/haa924/shahzaib-portfolio/tree/main/skin", files: ["app.py", "skin_analyzer.py", "product_analyzer.py", "matcher_engine.py"] },
+      { id: "plantvilage", name: "PlantVillage AI (Crop Disease Diagnosis)", description: "MobileNetV2 deep learning leaf pathology classifier with agronomic symptoms and treatment plans.", runner_type: "streamlit", input_mode: "image", runnable: false, has_real_ui: false, repo: "haa924/shahzaib-portfolio", github_url: "https://github.com/haa924/shahzaib-portfolio/tree/main/PlantVilage", files: ["app.py", "disease_info.py", "train.py"] },
+      { id: "classification-of-mod-main", name: "OralScan AI (Oral Disease Classifier & RAG)", description: "InceptionResNetV2 7-class oral disease image classifier paired with FAISS medical RAG retrieval.", runner_type: "gradio", input_mode: "image", runnable: false, has_real_ui: false, repo: "haa924/shahzaib-portfolio", github_url: "https://github.com/haa924/shahzaib-portfolio/tree/main/Classification-of-MOD-main", files: ["app.py", "OralScan_AI_Project_Proposal.md"] },
+      { id: "competition", name: "Flood Forecasting & Risk Model", description: "Predicts flood risk from rainfall, river level, humidity, and soil moisture using scikit-learn + React dashboard.", runner_type: "sklearn", input_mode: "form", runnable: false, has_real_ui: false, repo: "haa924/shahzaib-portfolio", github_url: "https://github.com/haa924/shahzaib-portfolio/tree/main/competition", files: ["backend/app.py", "backend/model.pkl", "frontend/dist/index.html"] },
+      { id: "challange", name: "AgriSmart AI (Multilingual Farm Advisor)", description: "Flan-T5 agriculture expert assistant answering farmer questions in English, Urdu, and Hindi.", runner_type: "streamlit", input_mode: "form", runnable: false, has_real_ui: false, repo: "haa924/shahzaib-portfolio", github_url: "https://github.com/haa924/shahzaib-portfolio/tree/main/Challange", files: ["Backend/main.py", "Backend/model_wrapper.py", "frontend/streamlit_app.py"] },
+      { id: "translation", name: "AI Machine Translation System", description: "Multilingual neural translation across English, Urdu, Hindi, French, German, Spanish, and Chinese.", runner_type: "gradio", input_mode: "form", runnable: false, has_real_ui: false, repo: "haa924/shahzaib-portfolio", github_url: "https://github.com/haa924/shahzaib-portfolio/tree/main/Translation", files: ["app.py", "requirements.txt"] },
+      { id: "student-queries", name: "QnA Academic Chatbot", description: "Bilingual (English / Roman Urdu) academic assistant for curriculum, admissions, and study program queries.", runner_type: "gradio", input_mode: "form", runnable: false, has_real_ui: false, repo: "haa924/shahzaib-portfolio", github_url: "https://github.com/haa924/shahzaib-portfolio/tree/main/Student%20Queries/QnA%20Academic%20Chatbot", files: ["app.py", "requirements.txt"] },
+      { id: "image-generation", name: "AI Image Generation (Stable Diffusion v1.5)", description: "Text-to-image generation pipeline supporting Realistic, Anime, Oil Painting, Cyberpunk, and Watercolor styles.", runner_type: "gradio", input_mode: "form", runnable: false, has_real_ui: false, repo: "haa924/shahzaib-portfolio", github_url: "https://github.com/haa924/shahzaib-portfolio/tree/main/image%20Generation", files: ["app.py", "requirements.txt"] },
+      { id: "project", name: "ESP32 8-Channel Pressure Sensor System", description: "Simulates real-time 8-channel analog pressure sensor acquisition and computes live channel analytics.", runner_type: "gradio", input_mode: "form", runnable: false, has_real_ui: false, repo: "haa924/shahzaib-portfolio", github_url: "https://github.com/haa924/shahzaib-portfolio/tree/main/project", files: ["app.py", "requirements.txt"] }
+    ];
+
+    const PROFILE = {
+      email: "arainshahzaib396@gmail.com",
+      cv: "/assets/Shahzaib-Arain-CV.pdf",
+      coverLetter: "/assets/Shahzaib-Arain-Cover-Letter.pdf",
+      photo: "/assets/profile.jpg",
+      github: "https://github.com/haa924/shahzaib-portfolio",
+      linkedin: "https://www.linkedin.com/in/shahzaib-arain-ba9448323/",
+      kaggle: "https://www.kaggle.com/shahzaib0806",
+      huggingface: "https://huggingface.co/ShahzaibArain"
+    };
+
+    const SKILLS = [
+      "Python","Machine Learning","Deep Learning","Computer Vision","Generative AI",
+      "RAG","NLP","Data Analytics","SQL","Pandas","Power BI","TensorFlow",
+      "PyTorch","ONNX","FastAPI"
+    ];
+
+    const CERTIFICATIONS = [
+      {
+        name: "Google Cloud Career Launchpad — Data Analytics Track",
+        issuer: "Google Cloud Learning Services",
+        date: "Issued 14 Jan 2025 • ID: lz4gXHSw",
+        image: "/assets/certs/google-cloud-data-analytics.jpg"
+      },
+      {
+        name: "Applying Machine Learning to your Data",
+        issuer: "Google Cloud Completion Badge",
+        date: "Machine Learning & Cloud",
+        image: "/assets/certs/applying-ml-to-data.jpg"
+      },
+      {
+        name: "Introduction to AI Agents",
+        issuer: "Google Cloud Completion Badge",
+        date: "Agentic AI Systems",
+        image: "/assets/certs/intro-ai-agents.png"
+      },
+      {
+        name: "Introduction to Generative AI",
+        issuer: "Google Cloud Completion Badge",
+        date: "Generative AI",
+        image: "/assets/certs/intro-generative-ai.png"
+      },
+      {
+        name: "Introduction to Large Language Models",
+        issuer: "Google Cloud Completion Badge",
+        date: "LLMs & NLP",
+        image: "/assets/certs/intro-llm.png"
+      }
+    ];
+
+    const RESEARCH_PAPERS = [
+      {
+        title: "Noise-Resilient Multimodal Video RAG Enhancing Urdu Retrieval",
+        authors: "Fakhir Khan, Mehwish Leghari, Waqas Ahmed Khilji, Shahzaib Arain, Naeem Ahmed Ghouri, Mubashir Ul Hassan",
+        description: "Proposes a Noise-Resilient Multimodal Video RAG architecture integrating Demucs source separation, OpenAI Whisper transcription, BLIP visual captioning, CLIP embeddings, and LLaMA-3.3-70B for accurate Pakistani Urdu Video QA (achieving an average BERTScore of 0.74 across 15 noisy video conditions).",
+        venue: "2026 5th International Conference on Computing, Mathematics and Engineering Technologies (iCoMET) • IEEE",
+        doi: "10.1109/iCoMET69771.2026.11591849",
+        year: "2026 • IEEE",
+        pdf: "",
+        link: "https://ieeexplore.ieee.org/document/11591849"
+      }
+    ];
+
+    let powerBiProjects = [
+      {
+        id: "madhav-ecommerce-sales",
+        title: "Madhav Ecommerce Sales Dashboard",
+        description: "Interactive Power BI business intelligence dashboard tracking 438K sales amount, 37K profit, 5,615 quantity, and 121K AOV across quarters, states, product categories, payment modes, and top customers.",
+        category: "Sales & Profit Analytics • Power BI",
+        image: "/assets/powerbi/madhav-ecommerce-sales.jpg",
+        link: ""
+      }
+    ];
+
+    let projects = [];
+    let currentProject = null;
+    let selectedImageFile = null;
+    let selectedImageUrl = null;
+
+    const $ = (id) => document.getElementById(id);
+
+    function escapeHTML(v) {
+      return String(v ?? "").replace(/[&<>"']/g, c => ({
+        "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"
+      }[c]));
+    }
+    function escapeAttr(v) { return escapeHTML(v); }
+
+    function renderSkills() {
+      $("skillsGrid").innerHTML = SKILLS.map(s =>
+        `<div class="card rounded-xl px-3 py-4 text-center text-sm text-slate-200">${escapeHTML(s)}</div>`
+      ).join("");
+    }
+
+    function openLightbox(src, title) {
+      $("lightboxImg").src = src;
+      $("lightboxTitle").textContent = title || "";
+      $("lightboxModal").classList.remove("hidden");
+    }
+
+    function renderResearch() {
+      $("researchGrid").innerHTML = RESEARCH_PAPERS.map(p => `
+        <article class="card rounded-2xl p-5 md:col-span-2 xl:col-span-3">
+          <div class="flex flex-wrap items-start justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <div class="text-4xl">📄</div>
+              <div>
+                <span class="text-xs px-2.5 py-1 rounded-full bg-cyan-500/10 text-cyan-300 font-semibold">${escapeHTML(p.year || "IEEE Publication")}</span>
+                ${p.doi ? `<span class="ml-2 text-xs text-slate-400">DOI: <code>${escapeHTML(p.doi)}</code></span>` : ""}
+              </div>
+            </div>
+          </div>
+          <h3 class="font-bold text-xl mt-4 text-white">${escapeHTML(p.title)}</h3>
+          ${p.authors ? `<p class="text-xs text-slate-300 mt-1.5"><b>Authors:</b> ${escapeHTML(p.authors)}</p>` : ""}
+          <p class="text-xs text-cyan-300 mt-1">${escapeHTML(p.venue || "Research")}</p>
+          <p class="text-sm text-slate-400 mt-3 leading-6">${escapeHTML(p.description || "")}</p>
+          <div class="flex flex-wrap gap-3 mt-5">
+            ${p.link ? `<a href="${escapeAttr(p.link)}" target="_blank" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-xs font-semibold text-white">Read on IEEE Xplore ↗</a>` : ""}
+            ${p.pdf ? `<a href="${escapeAttr(p.pdf)}" target="_blank" class="px-4 py-2.5 rounded-xl border border-cyan-500/30 text-cyan-300 text-xs font-semibold">Open PDF</a>` : ""}
+          </div>
+        </article>`).join("");
+    }
+
+    function renderPowerBI() {
+      $("powerBiGrid").innerHTML = powerBiProjects.map(p => `
+        <article class="card rounded-2xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="h-52 bg-slate-900 flex items-center justify-center overflow-hidden cursor-pointer"
+                 onclick="${p.image ? `openLightbox('${escapeAttr(p.image)}', '${escapeAttr(p.title)}')` : ""}">
+              ${p.image ? `<img src="${escapeAttr(p.image)}" alt="${escapeAttr(p.title)} screenshot" class="w-full h-full object-cover hover:scale-105 transition duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />` : ""}
+              <div style="${p.image ? "display:none" : "display:flex"}" class="w-full h-full items-center justify-center text-6xl">📊</div>
+            </div>
+            <div class="p-5">
+              <div class="flex items-center justify-between gap-3">
+                <h3 class="font-bold">${escapeHTML(p.title)}</h3>
+                <span class="text-[10px] px-2 py-1 rounded-full bg-amber-500/10 text-amber-300">POWER BI</span>
+              </div>
+              <p class="text-xs text-slate-500 mt-1">${escapeHTML(p.category || "Data Analytics")}</p>
+              <p class="text-sm text-slate-400 mt-3 leading-6">${escapeHTML(p.description || "")}</p>
+            </div>
+          </div>
+          <div class="p-5 pt-0 flex gap-2">
+            ${p.image ? `<button onclick="openLightbox('${escapeAttr(p.image)}', '${escapeAttr(p.title)}')" class="flex-1 text-center px-3 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-xs font-semibold text-white">View Dashboard</button>` : ""}
+            ${p.link ? `<a href="${escapeAttr(p.link)}" target="_blank" class="flex-1 text-center px-3 py-2 rounded-lg border border-amber-500/40 text-amber-200 hover:bg-amber-500/10 text-xs font-semibold">Live Link ↗</a>` : ""}
+          </div>
+        </article>`).join("");
+    }
+
+    function renderCerts() {
+      $("certGrid").innerHTML = CERTIFICATIONS.map(c => `
+        <article class="card rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer hover:border-cyan-400/60 transition"
+                 onclick="openLightbox('${escapeAttr(c.image)}', '${escapeAttr(c.name)}')">
+          <div class="h-44 bg-white flex items-center justify-center p-2 overflow-hidden">
+            <img src="${escapeAttr(c.image)}" alt="${escapeAttr(c.name)}" class="w-full h-full object-contain hover:scale-105 transition duration-300" />
+          </div>
+          <div class="p-4">
+            <b class="text-sm text-white block leading-snug">${escapeHTML(c.name)}</b>
+            <p class="text-xs text-cyan-300 mt-1.5">${escapeHTML(c.issuer)}</p>
+            <p class="text-[11px] text-slate-400 mt-1">${escapeHTML(c.date)}</p>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function updateGithubBanner(gh) {
+      if (!gh) return;
+      $("repoHeaderLink").href = gh.repo_url || PROFILE.github;
+      $("repoHeaderLink").textContent = `github.com/${gh.repo}`;
+
+      if (gh.connected) {
+        $("githubDot").className = "status-dot bg-emerald-400";
+        $("githubStatusText").textContent = `Connected • ${gh.project_count} project${gh.project_count === 1 ? "" : "s"} (${gh.branch || "main"}${gh.commit_sha ? " @" + gh.commit_sha : ""})`;
+        $("githubNotice").classList.add("hidden");
+      } else {
+        $("githubDot").className = "status-dot bg-amber-400";
+        $("githubStatusText").textContent = `Not synced (HTTP ${gh.http_status || "?"})`;
+        $("githubNotice").classList.remove("hidden");
+        $("githubNotice").innerHTML = `
+          <b>GitHub Connection Notice:</b> ${escapeHTML(gh.error || "Unable to sync repository.")}
+          <div class="mt-2 text-xs text-slate-300">
+            If <code>${escapeHTML(gh.repo)}</code> is private, set <code>GITHUB_TOKEN</code> in Hugging Face Space <b>Settings → Variables and secrets</b> (or <code>.env</code> locally), or make the repository public and click <b>Sync GitHub</b>.
+          </div>`;
+      }
+    }
+
+    function getProjectIcon(p) {
+      const id = (p.id || "").toLowerCase();
+      const name = (p.name || "").toLowerCase();
+      const map = {
+        "ai-doctor": "🏥",
+        "skin": "🧴",
+        "plantvilage": "🌿",
+        "challange": "🌾",
+        "translation": "🌍",
+        "classification-of-mod-main": "🦷",
+        "competition": "🌊",
+        "image-generation": "🎨",
+        "student-queries": "🎓",
+        "project": "📡"
+      };
+      if (map[id]) return map[id];
+      if (name.includes("hospital") || name.includes("doctor")) return "🏥";
+      if (name.includes("skin") || name.includes("derma")) return "🧴";
+      if (name.includes("plant") || name.includes("crop")) return "🌿";
+      if (name.includes("agri") || name.includes("farm")) return "🌾";
+      if (name.includes("translat")) return "🌍";
+      if (name.includes("oral") || name.includes("teeth")) return "🦷";
+      if (name.includes("flood")) return "🌊";
+      if (name.includes("image") || name.includes("art")) return "🎨";
+      if (name.includes("academic") || name.includes("student") || name.includes("qna")) return "🎓";
+      if (name.includes("sensor") || name.includes("esp32")) return "📡";
+      if (p.runner_type === "onnx") return "🧠";
+      if (p.runner_type === "sklearn") return "📈";
+      if (p.runner_type === "notebook") return "📓";
+      return "🤖";
+    }
+
+    function renderProjects() {
+      if (!projects.length) {
+        $("projectGrid").innerHTML = `
+          <div class="md:col-span-2 xl:col-span-3 card rounded-2xl p-8 text-center text-slate-400">
+            <div class="text-4xl mb-3">📦</div>
+            <p class="font-semibold text-slate-200">No projects discovered yet from ${escapeHTML("haa924/shahzaib-portfolio")}</p>
+            <p class="text-sm mt-1">Once the repository is accessible and contains your AI/ML folders, models, or notebooks, they will appear here automatically.</p>
+          </div>`;
+        $("labProjectSelect").innerHTML = `<option value="">No synced projects</option>`;
+        selectLabProject(null);
+        return;
+      }
+
+      $("projectGrid").innerHTML = projects.map(p => `
+        <article class="card rounded-2xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="h-28 bg-gradient-to-br from-indigo-700/30 via-cyan-600/10 to-slate-900 flex items-center justify-center text-5xl">
+              ${getProjectIcon(p)}
+            </div>
+            <div class="p-4">
+              <div class="flex items-start justify-between gap-2">
+                <h3 class="font-bold">${escapeHTML(p.name)}</h3>
+                <span class="text-[10px] px-2 py-1 rounded-full ${p.runnable ? "bg-emerald-500/10 text-emerald-300" : "bg-cyan-500/10 text-cyan-300"}">
+                  ${escapeHTML(p.runner_type.toUpperCase())}
+                </span>
+              </div>
+              <p class="text-xs text-slate-400 mt-2 min-h-10 leading-5">${escapeHTML(p.description || "")}</p>
+            </div>
+          </div>
+          <div class="p-4 pt-0 flex gap-2">
+            ${p.has_real_ui ? `
+              <button class="flex-1 px-3 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold"
+                      onclick="launchProject('${escapeAttr(p.id)}', 'real')">
+                Open Real UI
+              </button>
+              <button class="px-3 py-2 rounded-lg bg-emerald-500/15 text-emerald-300 hover:bg-emerald-500/25 text-xs font-semibold"
+                      onclick="launchProject('${escapeAttr(p.id)}', 'api')">
+                Quick API
+              </button>` : `
+              <button class="flex-1 px-3 py-2 rounded-lg ${p.runnable ? "bg-emerald-500/15 text-emerald-300 hover:bg-emerald-500/25" : "bg-indigo-600/80 text-white hover:bg-indigo-500"} text-xs font-semibold"
+                      onclick="launchProject('${escapeAttr(p.id)}', 'api')">
+                ${p.runnable ? "Run Live" : "Inspect Project"}
+              </button>`}
+            <a href="${escapeAttr(p.github_url)}" target="_blank" class="px-3 py-2 rounded-lg border border-slate-700 hover:border-cyan-400/60 text-slate-300 text-xs">
+              GitHub ↗
+            </a>
+          </div>
+        </article>
+      `).join("");
+
+      $("labProjectSelect").innerHTML = projects.map(p =>
+        `<option value="${escapeAttr(p.id)}">${escapeHTML(p.name)} (${escapeHTML(p.runner_type)})</option>`
+      ).join("");
+
+      selectLabProject(projects[0], "api");
+    }
+
+    let currentLabMode = "api";
+
+    function launchProject(id, mode = "real") {
+      const p = projects.find(x => x.id === id);
+      if (!p) return;
+      $("labProjectSelect").value = id;
+      selectLabProject(p, mode);
+      document.querySelector("#lab").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function setLabModeButtons(mode) {
+      currentLabMode = mode;
+      if (mode === "real") {
+        $("tabRealUiBtn").className = "px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold";
+        $("tabQuickApiBtn").className = "px-4 py-2 rounded-xl border border-slate-700 text-slate-300 hover:border-cyan-400/50 text-xs font-semibold";
+      } else {
+        $("tabRealUiBtn").className = "px-4 py-2 rounded-xl border border-slate-700 text-slate-300 hover:border-cyan-400/50 text-xs font-semibold";
+        $("tabQuickApiBtn").className = "px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold";
+      }
+    }
+
+    async function startRealProjectUi(p) {
+      $("realUiArea").classList.remove("hidden");
+      $("realUiLoading").classList.remove("hidden");
+      $("realUiLoadingText").textContent = `Starting ${p.name} (${(p.real_ui_kind || "app").toUpperCase()})...`;
+      $("realUiError").classList.add("hidden");
+      $("realUiFrame").classList.add("hidden");
+      $("realUiControls").classList.add("hidden");
+      $("modelStatus").textContent = `Starting ${(p.real_ui_kind || "UI").toUpperCase()}...`;
+      setProgress(40, `Launching ${p.name} UI...`);
+
+      try {
+        const res = await fetch(apiUrl(`/api/apps/${encodeURIComponent(p.id)}/start`), { method: "POST" });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Failed to launch project UI.");
+        if (!currentProject || currentProject.id !== p.id || currentLabMode !== "real") return;
+
+        const targetUrl = data.url.startsWith("http") ? data.url : apiUrl(data.url);
+        $("realUiLoading").classList.add("hidden");
+        $("realUiFrame").src = targetUrl;
+        $("realUiFrame").classList.remove("hidden");
+        $("openNewTabBtn").href = targetUrl;
+        $("realUiControls").classList.remove("hidden");
+        $("modelStatus").textContent = `Live (${(data.kind || "UI").toUpperCase()})`;
+        setProgress(100, "Real UI Running");
+      } catch (err) {
+        $("realUiLoading").classList.add("hidden");
+        $("realUiError").classList.remove("hidden");
+        $("realUiError").innerHTML = `<b>Could not launch real UI:</b> ${escapeHTML(err.message)}<p class="mt-2 text-xs text-slate-400">You can switch to <b>⚡ Quick API Mode</b> above to run inference directly.</p>`;
+        $("modelStatus").textContent = "Launch error";
+        setProgress(0, "Error");
+      }
+    }
+
+    function selectLabProject(p, preferredMode = null) {
+      currentProject = p;
+      $("resultPanel").classList.add("hidden");
+      $("imageDemoArea").classList.add("hidden");
+      $("jsonDemoArea").classList.add("hidden");
+      $("inspectDemoArea").classList.add("hidden");
+      $("realUiArea").classList.add("hidden");
+      $("realUiControls").classList.add("hidden");
+      $("emptyLabArea").classList.add("hidden");
+      $("labModeBar").classList.add("hidden");
+
+      if (!p) {
+        $("emptyLabArea").classList.remove("hidden");
+        $("modelStatus").textContent = "Waiting for GitHub sync";
+        $("runtimeLabel").textContent = "Python FastAPI";
+        setProgress(0, "Ready");
+        return;
+      }
+
+      $("runtimeLabel").textContent = p.real_ui_kind ? `${p.real_ui_kind.toUpperCase()} + FastAPI` : p.runner_type.toUpperCase();
+      $("sourceLabel").textContent = p.repo || "haa924/shahzaib-portfolio";
+
+      const useRealUi = Boolean(p.has_real_ui) && (preferredMode === "real");
+      if (p.has_real_ui) {
+        $("labModeBar").classList.remove("hidden");
+      }
+
+      if (useRealUi) {
+        setLabModeButtons("real");
+        startRealProjectUi(p);
+        return;
+      }
+
+      setLabModeButtons("api");
+      $("modelStatus").textContent = p.runnable ? "Ready on Python Backend" : "Inspection / Notebook View";
+      setProgress(0, "Ready");
+
+      if (p.runnable && (p.input_mode === "image" || p.input_mode === "image+form")) {
+        $("imageDemoArea").classList.remove("hidden");
+        renderFieldList($("imageExtraFields"), p.fields || []);
+        $("analyzeBtn").disabled = !selectedImageFile;
+      } else if (p.runnable) {
+        $("jsonDemoArea").classList.remove("hidden");
+        renderDynamicFields(p);
+      } else {
+        $("inspectDemoArea").classList.remove("hidden");
+        renderInspectView(p);
+      }
+    }
+
+    function renderFieldList(container, fields) {
+      if (!fields || !fields.length) {
+        container.innerHTML = "";
+        return;
+      }
+      container.innerHTML = fields.map(f => {
+        const cls = "lab-field-input w-full mt-1 bg-[#061423] border border-slate-700 rounded-xl px-3 py-2 text-sm outline-none";
+        if (f.type === "textarea") {
+          return `<div class="sm:col-span-2">
+            <label class="text-xs text-slate-400">${escapeHTML(f.label)}</label>
+            <textarea data-field-name="${escapeAttr(f.name)}" data-field-type="textarea" rows="3" class="${cls}" placeholder="${escapeAttr(f.placeholder || "")}">${escapeHTML(f.default ?? "")}</textarea>
+          </div>`;
+        }
+        if (f.type === "select") {
+          return `<div>
+            <label class="text-xs text-slate-400">${escapeHTML(f.label)}</label>
+            <select data-field-name="${escapeAttr(f.name)}" data-field-type="select" class="${cls}">
+              ${(f.options || []).map(opt => `<option value="${escapeAttr(opt)}" ${opt === f.default ? "selected" : ""}>${escapeHTML(opt)}</option>`).join("")}
+            </select>
+          </div>`;
+        }
+        const inputType = f.type === "number" ? "number" : "text";
+        return `<div>
+          <label class="text-xs text-slate-400">${escapeHTML(f.label)}</label>
+          <input data-field-name="${escapeAttr(f.name)}" data-field-type="${inputType}" type="${inputType}" step="any" value="${escapeAttr(f.default ?? "")}" placeholder="${escapeAttr(f.placeholder || "")}" class="${cls}" />
+        </div>`;
+      }).join("");
+    }
+
+    function collectFieldValues(container) {
+      const inputs = container.querySelectorAll(".lab-field-input");
+      if (!inputs.length) return null;
+      const obj = {};
+      inputs.forEach(el => {
+        const key = el.dataset.fieldName;
+        const ftype = el.dataset.fieldType;
+        obj[key] = ftype === "number" ? Number(el.value || 0) : el.value;
+      });
+      return obj;
+    }
+
+    function renderDynamicFields(p) {
+      if (p.fields && p.fields.length) {
+        renderFieldList($("dynamicFields"), p.fields);
+        $("rawJsonWrap").classList.add("hidden");
+        return;
+      }
+      const features = p.schema?.features || [];
+      if (features.length > 0 && features.length <= 20) {
+        $("dynamicFields").innerHTML = features.map((f, idx) => `
+          <div>
+            <label class="text-xs text-slate-400">${escapeHTML(f)}</label>
+            <input data-feature-idx="${idx}" data-feature-name="${escapeAttr(f)}" type="number" step="any" value="0"
+                   class="feature-input w-full mt-1 bg-[#061423] border border-slate-700 rounded-xl px-3 py-2 text-sm outline-none" />
+          </div>
+        `).join("");
+        $("rawJsonWrap").classList.add("hidden");
+      } else {
+        $("dynamicFields").innerHTML = "";
+        $("rawJsonWrap").classList.remove("hidden");
+        const sample = p.schema?.num_features
+          ? JSON.stringify({ features: Array(p.schema.num_features).fill(0) }, null, 2)
+          : '{\n  "features": [1.0, 2.0, 3.0]\n}';
+        $("jsonInput").value = sample;
+      }
+    }
+
+    function renderInspectView(p) {
+      let html = `
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-3">
+          <div>
+            <h3 class="font-bold text-lg text-white">${escapeHTML(p.name)}</h3>
+            <p class="text-xs text-slate-400">${escapeHTML(p.description || "")}</p>
+          </div>
+          <a href="${escapeAttr(p.github_url)}" target="_blank" class="px-3 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-xs font-semibold text-white">
+            Open on GitHub ↗
+          </a>
+        </div>
+        <div>
+          <b class="text-xs text-slate-400 uppercase tracking-wider">Files (${(p.files || []).length})</b>
+          <div class="flex flex-wrap gap-2 mt-2">
+            ${(p.files || []).slice(0, 20).map(f => `<span class="text-xs px-2.5 py-1 rounded-lg bg-[#061423] border border-slate-700 text-slate-300">${escapeHTML(f)}</span>`).join("")}
+          </div>
+        </div>`;
+
+      if (p.notebook && p.notebook.code_cells && p.notebook.code_cells.length) {
+        html += `
+          <div>
+            <b class="text-xs text-slate-400 uppercase tracking-wider">Notebook Preview (${escapeHTML(p.notebook.file || "notebook.ipynb")})</b>
+            <div class="space-y-3 mt-2 max-h-96 overflow-y-auto scrollbar pr-1">
+              ${p.notebook.code_cells.map((c, idx) => `
+                <div class="rounded-xl bg-[#05101d] border border-slate-800 p-3">
+                  <div class="text-[11px] text-cyan-300 mb-1">Cell [${idx + 1}]</div>
+                  <pre class="text-xs text-slate-200 overflow-x-auto whitespace-pre-wrap">${escapeHTML(c.source)}</pre>
+                  ${c.outputs && c.outputs.length ? `<div class="mt-2 pt-2 border-t border-slate-800 text-xs text-emerald-300 whitespace-pre-wrap">${escapeHTML(c.outputs.join("\n"))}</div>` : ""}
+                </div>
+              `).join("")}
+            </div>
+          </div>`;
+      } else if (p.readme) {
+        html += `
+          <div>
+            <b class="text-xs text-slate-400 uppercase tracking-wider">README.md</b>
+            <pre class="mt-2 p-4 rounded-xl bg-[#05101d] border border-slate-800 text-xs text-slate-300 max-h-80 overflow-y-auto whitespace-pre-wrap">${escapeHTML(p.readme)}</pre>
+          </div>`;
+      }
+
+      $("inspectContent").innerHTML = html;
+    }
+
+    async function runImagePrediction() {
+      if (!currentProject || !selectedImageFile) return;
+      setProgress(35, "Sending image to Python backend...");
+      const form = new FormData();
+      form.append("file", selectedImageFile);
+      const extra = collectFieldValues($("imageExtraFields"));
+      if (extra) form.append("payload", JSON.stringify(extra));
+
+      try {
+        const res = await fetch(apiUrl(`/api/projects/${encodeURIComponent(currentProject.id)}/predict`), {
+          method: "POST",
+          body: form
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Prediction failed");
+        setProgress(100, "Complete");
+        renderPredictionResult(data);
+      } catch (err) {
+        setProgress(0, "Error");
+        showPredictionError(err.message);
+      }
+    }
+
+    async function runJsonPrediction() {
+      if (!currentProject) return;
+      setProgress(35, "Running Python inference...");
+
+      let body = collectFieldValues($("dynamicFields"));
+      if (!body) {
+        const featureInputs = document.querySelectorAll(".feature-input");
+        if (featureInputs.length > 0) {
+          const features = Array.from(featureInputs).map(el => Number(el.value) || 0);
+          body = { features };
+        } else {
+          try {
+            body = JSON.parse($("jsonInput").value || "{}");
+          } catch {
+            return showPredictionError("Invalid JSON input.");
+          }
+        }
+      }
+
+      try {
+        const res = await fetch(apiUrl(`/api/projects/${encodeURIComponent(currentProject.id)}/predict-json`), {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(body)
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Prediction failed");
+        setProgress(100, "Complete");
+        renderPredictionResult(data);
+      } catch (err) {
+        setProgress(0, "Error");
+        showPredictionError(err.message);
+      }
+    }
+
+    function renderPredictionResult(data) {
+      $("resultPanel").classList.remove("hidden");
+      if (data.image_data_url) {
+        $("resultPanel").innerHTML = `
+          <div class="card rounded-xl p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <h3 class="font-bold">Generated Image</h3>
+              <div class="flex items-center gap-3">
+                <span class="text-xs text-emerald-300">${escapeHTML(data.runtime)} • ${escapeHTML(data.inference_ms)} ms</span>
+                <a href="${escapeAttr(data.image_data_url)}" download="generated-ai-image.png" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-xs font-semibold text-white">Download Image</a>
+              </div>
+            </div>
+            <img src="${escapeAttr(data.image_data_url)}" alt="Generated" class="max-h-96 mx-auto rounded-xl" />
+          </div>`;
+      } else if (data.translated_text !== undefined) {
+        $("resultPanel").innerHTML = `
+          <div class="card rounded-xl p-5">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="font-bold">Translation (${escapeHTML(data.source_language)} → ${escapeHTML(data.target_language)})</h3>
+              <span class="text-xs text-emerald-300">${escapeHTML(data.inference_ms)} ms</span>
+            </div>
+            <div class="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-lg text-emerald-200 whitespace-pre-wrap">${escapeHTML(data.translated_text)}</div>
+          </div>`;
+      } else if (data.consultation_response !== undefined) {
+        $("resultPanel").innerHTML = `
+          <div class="card rounded-xl p-5 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-bold text-cyan-300">${escapeHTML(data.doctor_name)} — ${escapeHTML(data.department)} (${escapeHTML(data.recommended_room)})</h3>
+              <span class="text-xs px-2 py-1 rounded-full bg-emerald-500/10 text-emerald-300">${escapeHTML(data.urgency)} • ${escapeHTML(data.inference_ms)} ms</span>
+            </div>
+            <p class="text-xs text-slate-400">${escapeHTML(data.triage_reason || "")}</p>
+            <div class="p-4 rounded-xl bg-[#05101d] border border-slate-800 text-sm text-slate-200 whitespace-pre-wrap leading-6">${escapeHTML(data.consultation_response)}</div>
+          </div>`;
+      } else if (data.verdict !== undefined && data.skin_profile) {
+        $("resultPanel").innerHTML = `
+          <div class="card rounded-xl p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-bold text-lg text-emerald-300">${escapeHTML(data.verdict)} (Score: ${escapeHTML(data.compatibility_score)}/100)</h3>
+              <span class="text-xs text-slate-400">${escapeHTML(data.runtime)} • ${escapeHTML(data.inference_ms)} ms</span>
+            </div>
+            <div class="grid sm:grid-cols-4 gap-2 text-xs">
+              <div class="p-3 rounded-lg bg-[#05101d] border border-slate-800"><b>Skin Type:</b><br>${escapeHTML(data.skin_profile.skin_type)}</div>
+              <div class="p-3 rounded-lg bg-[#05101d] border border-slate-800"><b>Acne Score:</b><br>${escapeHTML(data.skin_profile.acne_score)}</div>
+              <div class="p-3 rounded-lg bg-[#05101d] border border-slate-800"><b>Redness:</b><br>${escapeHTML(data.skin_profile.redness_index)}</div>
+              <div class="p-3 rounded-lg bg-[#05101d] border border-slate-800"><b>Barrier:</b><br>${escapeHTML(data.skin_profile.barrier_status)}</div>
+            </div>
+            <pre class="text-xs bg-[#05101d] p-4 rounded-xl border border-slate-800 overflow-x-auto text-slate-200 whitespace-pre-wrap">${escapeHTML(JSON.stringify({ product: data.product_name, conflicts: data.conflicts, synergies: data.synergies }, null, 2))}</pre>
+          </div>`;
+      } else if (Array.isArray(data.predictions) && data.predictions.length) {
+        const top = data.top_prediction || data.predictions[0];
+        $("resultPanel").innerHTML = `
+          <div class="grid md:grid-cols-[1fr_260px] gap-4">
+            <div class="card rounded-xl p-5">
+              <div class="flex items-center justify-between">
+                <h3 class="font-bold">Prediction Result</h3>
+                <span class="text-xs text-emerald-300">● ${escapeHTML(data.runtime || "Python Backend")}</span>
+              </div>
+              <div class="mt-4 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30">
+                <div class="text-2xl font-black text-emerald-300">${escapeHTML(top.label)}</div>
+                <div class="text-sm text-slate-300 mt-1">Score: ${(Number(top.score) * 100).toFixed(2)}%</div>
+                <div class="h-2 bg-slate-800 rounded-full mt-3 overflow-hidden">
+                  <div class="h-full bg-emerald-400" style="width:${Math.max(0, Math.min(100, Number(top.score) * 100))}%"></div>
+                </div>
+              </div>
+              <div class="mt-5 space-y-2">
+                ${data.predictions.slice(0, 10).map(r => `
+                  <div>
+                    <div class="flex justify-between text-xs">
+                      <span>${escapeHTML(r.label)}</span><span>${(Number(r.score) * 100).toFixed(2)}%</span>
+                    </div>
+                    <div class="h-1.5 bg-slate-800 rounded-full mt-1 overflow-hidden">
+                      <div class="h-full bg-cyan-400" style="width:${Math.max(0, Math.min(100, Number(r.score) * 100))}%"></div>
+                    </div>
+                  </div>
+                `).join("")}
+              </div>
+            </div>
+            <div class="card rounded-xl p-5 text-sm text-slate-400">
+              <b class="text-slate-200">Execution Info</b>
+              <p class="mt-3">Project: <span class="text-slate-300">${escapeHTML(data.project_name)}</span></p>
+              <p class="mt-2">Runtime: <span class="text-slate-300">${escapeHTML(data.runtime)}</span></p>
+              <p class="mt-2">Inference: <span class="text-emerald-300">${escapeHTML(data.inference_ms)} ms</span></p>
+            </div>
+          </div>`;
+      } else {
+        $("resultPanel").innerHTML = `
+          <div class="card rounded-xl p-5">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="font-bold">Python Output</h3>
+              <span class="text-xs text-emerald-300">${escapeHTML(data.runtime || "Python Backend")} • ${escapeHTML(data.inference_ms)} ms</span>
+            </div>
+            <pre class="text-xs bg-[#05101d] p-4 rounded-xl border border-slate-800 overflow-x-auto text-emerald-200 whitespace-pre-wrap">${escapeHTML(JSON.stringify(data, null, 2))}</pre>
+          </div>`;
+      }
+    }
+
+    function showPredictionError(message) {
+      $("resultPanel").classList.remove("hidden");
+      $("resultPanel").innerHTML = `
+        <div class="p-4 rounded-xl border border-red-500/30 bg-red-500/5 text-red-200">
+          <b>Inference error</b>
+          <p class="text-sm mt-1">${escapeHTML(message)}</p>
+        </div>`;
+    }
+
+    function setProgress(value, label) {
+      $("progressBar").style.width = value + "%";
+      $("progressValue").textContent = value + "%";
+      $("progressLabel").textContent = label;
+      $("modelStatus").textContent = label;
+    }
+
+    async function fetchProjectsFromBackend() {
+      const res = await fetch(apiUrl("/api/projects"));
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      projects = data.projects || [];
+      updateGithubBanner(data.github);
+      renderProjects();
+    }
+
+    async function syncGithubNow() {
+      const btn = $("syncGithubBtn");
+      btn.disabled = true;
+      btn.textContent = "Syncing...";
+      try {
+        const res = await fetch(apiUrl("/api/github/sync"), { method: "POST" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        projects = data.projects || [];
+        updateGithubBanner(data.status);
+        renderProjects();
+      } catch (err) {
+        $("githubNotice").classList.remove("hidden");
+        $("githubNotice").textContent = "Python backend not connected on this origin. Connect a Render backend URL (?backend=https://...) or run uvicorn locally to sync live.";
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "↻ Sync GitHub";
+      }
+    }
+
+    function bindDropZone(zone, input, handler) {
+      zone.onclick = () => input.click();
+      ["dragenter", "dragover"].forEach(evt => zone.addEventListener(evt, e => {
+        e.preventDefault(); zone.classList.add("drop-active");
+      }));
+      ["dragleave", "drop"].forEach(evt => zone.addEventListener(evt, e => {
+        e.preventDefault(); zone.classList.remove("drop-active");
+      }));
+      zone.addEventListener("drop", e => {
+        const f = e.dataTransfer.files[0];
+        if (f) handler(f);
+      });
+      input.onchange = e => {
+        const f = e.target.files[0];
+        if (f) handler(f);
+      };
+    }
+
+    /* ---------- Events ---------- */
+    $("mobileMenuBtn").onclick = () => $("mobileMenu").classList.toggle("hidden");
+    document.querySelectorAll("#mobileMenu a").forEach(a => a.onclick = () => $("mobileMenu").classList.add("hidden"));
+
+    $("syncGithubBtn").onclick = syncGithubNow;
+    $("labProjectSelect").onchange = e => {
+      const p = projects.find(x => x.id === e.target.value) || null;
+      selectLabProject(p, p && p.has_real_ui ? currentLabMode : "api");
+    };
+    $("tabRealUiBtn").onclick = () => {
+      if (currentProject && currentProject.has_real_ui) selectLabProject(currentProject, "real");
+    };
+    $("tabQuickApiBtn").onclick = () => {
+      if (currentProject) selectLabProject(currentProject, "api");
+    };
+    $("stopRealUiBtn").onclick = async () => {
+      if (!currentProject) return;
+      await fetch(apiUrl(`/api/apps/${encodeURIComponent(currentProject.id)}/stop`), { method: "POST" });
+      $("realUiFrame").src = "about:blank";
+      selectLabProject(currentProject, "api");
+    };
+
+    bindDropZone($("imageDrop"), $("imageInput"), file => {
+      if (!file.type.startsWith("image/")) return alert("Please select an image file.");
+      selectedImageFile = file;
+      if (selectedImageUrl) URL.revokeObjectURL(selectedImageUrl);
+      selectedImageUrl = URL.createObjectURL(file);
+      $("imagePreview").src = selectedImageUrl;
+      $("imagePreview").classList.remove("hidden");
+      $("analyzeBtn").disabled = !(currentProject && currentProject.runnable);
+    });
+
+    $("analyzeBtn").onclick = runImagePrediction;
+    $("runJsonBtn").onclick = runJsonPrediction;
+
+    $("contactForm").onsubmit = async e => {
+      e.preventDefault();
+      $("contactNotice").textContent = "Sending...";
+      try {
+        const res = await fetch(apiUrl("/api/contact"), {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            name: $("contactName").value,
+            email: $("contactSenderEmail").value,
+            message: $("contactMessage").value
+          })
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Failed to send message");
+        $("contactNotice").textContent = data.message || "Message sent!";
+        $("contactForm").reset();
+      } catch (err) {
+        $("contactNotice").textContent = "Direct email available: arainshahzaib396@gmail.com";
+      }
+    };
+
+    $("cvBtnTop").onclick = e => {
+      e.preventDefault();
+      window.open(PROFILE.cv, "_blank");
+    };
+    $("cvBtnAbout").onclick = e => {
+      e.preventDefault();
+      window.open(PROFILE.cv, "_blank");
+    };
+    $("coverLetterBtnTop").onclick = e => {
+      e.preventDefault();
+      window.open(PROFILE.coverLetter, "_blank");
+    };
+    $("coverLetterBtnAbout").onclick = e => {
+      e.preventDefault();
+      window.open(PROFILE.coverLetter, "_blank");
+    };
+
+    $("closeLightboxBtn").onclick = () => $("lightboxModal").classList.add("hidden");
+    $("lightboxModal").onclick = e => {
+      if (e.target === $("lightboxModal")) $("lightboxModal").classList.add("hidden");
+    };
+
+    $("openPowerBiModalBtn").onclick = () => $("powerBiModal").classList.remove("hidden");
+    $("closePowerBiModalBtn").onclick = () => $("powerBiModal").classList.add("hidden");
+    $("cancelPowerBiModalBtn").onclick = () => $("powerBiModal").classList.add("hidden");
+
+    $("powerBiForm").onsubmit = async e => {
+      e.preventDefault();
+      const btn = $("savePowerBiBtn");
+      btn.disabled = true;
+      btn.textContent = "Saving...";
+      try {
+        const form = new FormData();
+        form.append("title", $("pbiTitle").value);
+        form.append("category", $("pbiCategory").value);
+        form.append("description", $("pbiDesc").value);
+        form.append("link", $("pbiLink").value);
+        if ($("pbiImage").files[0]) form.append("image", $("pbiImage").files[0]);
+
+        const res = await fetch(apiUrl("/api/powerbi"), { method: "POST", body: form });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Failed to save Power BI project");
+        powerBiProjects = data.projects || powerBiProjects;
+        renderPowerBI();
+        $("powerBiForm").reset();
+        $("powerBiModal").classList.add("hidden");
+      } catch (err) {
+        alert("Error: " + err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Save Power BI Project";
+      }
+    };
+
+    async function fetchPowerBiFromBackend() {
+      try {
+        const res = await fetch(apiUrl("/api/powerbi"));
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data.projects) && data.projects.length) {
+            powerBiProjects = data.projects;
+            renderPowerBI();
+          }
+        }
+      } catch {}
+    }
+
+    /* ---------- Init ---------- */
+    (async function init() {
+      $("year").textContent = new Date().getFullYear();
+      $("emailText").textContent = PROFILE.email;
+      $("contactEmail").textContent = PROFILE.email;
+      renderSkills();
+      renderResearch();
+      renderPowerBI();
+      renderCerts();
+
+      try {
+        await Promise.all([fetchProjectsFromBackend(), fetchPowerBiFromBackend()]);
+      } catch (err) {
+        projects = STATIC_PROJECTS_FALLBACK;
+        $("githubDot").className = "status-dot bg-cyan-400";
+        $("githubStatusText").textContent = "GitHub Showcase (10 Projects • Static Mode)";
+        $("githubNotice").classList.remove("hidden");
+        $("githubNotice").innerHTML = `
+          <b>Static Showcase Active:</b> All 10 GitHub projects from <code>haa924/shahzaib-portfolio</code> are displayed below.
+          To enable live Python/Streamlit/Gradio execution on this page, deploy the included <code>render.yaml</code> / <code>Dockerfile.render</code> on <b>Render.com (Free)</b> and open <code>?backend=https://your-render-url.onrender.com</code>.`;
+        renderProjects();
+      }
+    })();
+  </script>
+</body>
+</html>
