@@ -1237,23 +1237,38 @@
 
     $("contactForm").onsubmit = async e => {
       e.preventDefault();
-      $("contactNotice").textContent = "Sending...";
+      const senderName = $("contactName").value.trim();
+      const senderEmail = $("contactSenderEmail").value.trim();
+      const senderMessage = $("contactMessage").value.trim();
+      $("contactNotice").textContent = "Sending message to arainshahzaib396@gmail.com...";
       try {
-        const res = await fetch(apiUrl("/api/contact"), {
+        const res = await fetch("https://formsubmit.co/ajax/arainshahzaib396@gmail.com", {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
           body: JSON.stringify({
-            name: $("contactName").value,
-            email: $("contactSenderEmail").value,
-            message: $("contactMessage").value
+            name: senderName,
+            email: senderEmail,
+            _replyto: senderEmail,
+            _subject: `Portfolio Contact from ${senderName}`,
+            _template: "table",
+            message: senderMessage
           })
         });
         const data = await res.json();
-        if (!res.ok) throw new Error(data.detail || "Failed to send message");
-        $("contactNotice").textContent = data.message || "Message sent!";
+        // Also log to Python backend if connected
+        fetch(apiUrl("/api/contact"), {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ name: senderName, email: senderEmail, message: senderMessage })
+        }).catch(() => {});
+
+        if (!res.ok || data.success === "false") {
+          throw new Error(data.message || "Could not send email.");
+        }
+        $("contactNotice").textContent = "✅ Message sent! Check arainshahzaib396@gmail.com (first-time FormSubmit activation may be in your inbox).";
         $("contactForm").reset();
       } catch (err) {
-        $("contactNotice").textContent = "Direct email available: arainshahzaib396@gmail.com";
+        $("contactNotice").textContent = "Error: " + err.message + " — You can also email arainshahzaib396@gmail.com directly.";
       }
     };
 
